@@ -1,4 +1,4 @@
-package com.pblcnr.topico.whiledowhile;
+package com.pblcnr.topico.lacofor;
 
 public class For02 {
     /* Somar números pares de 1 a 50

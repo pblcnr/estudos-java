@@ -1,4 +1,4 @@
-package com.pblcnr.topico.whiledowhile;
+package com.pblcnr.topico.lacofor;
 
 public class For01 {
     /* Imprimir números de 1 a 100

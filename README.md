@@ -21,11 +21,12 @@ estudos-java/
 │               │   ├── construtores/
 │               │   ├── enumeracao/
 │               │   ├── gettersetter/
-│               │   └── heranca/
+│               │   ├── heranca/
+│               │   └── interfaces/
 │               └── topico/
-│                   ├── arrays/
-│                   ├── cinco/
+│                   ├── arrays/              
 │                   ├── estruturascondicionais/
+│                   ├── lacofor/
 │                   ├── switchcase/
 │                   ├── tiposoperadores/
 │                   └── whiledowhile/
@@ -92,6 +93,13 @@ estudos-java/
 - Implementação obrigatória em classes filhas
 - Design de hierarquias com classes abstratas
 
+### 10. Interfaces
+- Definição e criação de interfaces `interface`
+- Métodos abstratos obrigatórios
+- Implementação de interfaces `implements`
+- Validações e regras de negócio específicas
+- Métodos próprios adicionais em cada implementação
+
 ## Tecnologias Utilizadas
 
 - **Java 21**
@@ -113,9 +121,9 @@ Cada pasta contém:
 
 ## Próximos Estudos
 
-- Interfaces
-- Collections (ArrayList, HashMap, etc.)
+- Polimorfismo
 - Tratamento de Exceções (try/catch)
+- Collections (ArrayList, HashMap, etc.)
 - Entrada e Saída de Dados (I/O)
 - Programação com Threads
 - Frameworks: Spring Boot

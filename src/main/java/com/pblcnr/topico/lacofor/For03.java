@@ -1,4 +1,4 @@
-package com.pblcnr.topico.whiledowhile;
+package com.pblcnr.topico.lacofor;
 
 import java.util.Scanner;
 

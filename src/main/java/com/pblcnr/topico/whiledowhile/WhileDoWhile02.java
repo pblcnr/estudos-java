@@ -1,4 +1,4 @@
-package com.pblcnr.topico.cinco;
+package com.pblcnr.topico.whiledowhile;
 
 import java.util.Scanner;
 
